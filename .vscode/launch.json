@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "FruitVegShop",
+            "request": "launch",
+            "mainClass": "FruitVegShop",
+            "projectName": "FruitVegShop_5d34d47d"
+        },
+        {
+            "type": "java",
+            "name": "FruitVegShop",
+            "request": "launch",
+            "mainClass": "FruitVegShop",
+            "projectName": "FruitVegShop_ba6b9f0d"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Program",
+            "program": "${file}"
+        }
+    ]
+}
